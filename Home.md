@@ -191,20 +191,6 @@
   * Error (404): If the task with the given ID does not exist.
 
 
-## 6. Logout User
-
-* Endpoint: `api/logout`
-
-* Method: POST
-
-* Description : This endpoint allows the authenticated user to log out, revoking their current token.
-
-* Request Headers: 
-  * Authorization: Bearer your-api-token
-
-* Response: 
-  * Success (204): If the token is successfully revoked, the user is logged out.
-  * Error (401): If the user is not authenticated.
 
 
 
